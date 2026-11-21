@@ -1,0 +1,9 @@
+{
+  "id": "u-superadmin",
+  "name": "Superadmin",
+  "email": "admin@larkfield.example",
+  "password": "password",
+  "active": true,
+  "organizationId": null,
+  "roles": ["superadmin"]
+}

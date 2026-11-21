@@ -1,0 +1,7 @@
+{
+  "name": "larkfield-quotes",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/start.mjs"
+  }
+}

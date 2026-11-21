@@ -1,0 +1,63 @@
+sku,description,manufacturer,category,list_price,ceiling_price
+
+
+ALD-KS15-5165,"Aldane Kestra 15 Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,1289.99,1032.00
+ALD-KS15-7165,"Aldane Kestra 15 Laptop, Core i7, 16GB, 512GB SSD",Aldane,Laptops,1449.99,1189.88
+ALD-SL14-5165,"Aldane Solent 14 Rugged Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,2219.99,1917.35
+ALD-SL14-7321,"Aldane Solent 14 Rugged Laptop, Core i7, 32GB, 1TB SSD",Aldane,Laptops,3589.99,2390.00
+ALD-VR13-5165,"Aldane Vireo 13 G4 Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,1109.99,846.00
+ALD-VR13-7165,"Aldane Vireo 13 G4 Laptop, Core i7, 16GB, 512GB SSD",Aldane,Laptops,1349.99,1006.40
+ALD-VR13-7321,"Aldane Vireo 13 G4 Laptop, Core i7, 32GB, 1TB SSD",Aldane,Laptops,1639.99,1349.00
+ALD-VR14-5165,"Aldane Vireo 14 G4 Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,1289.99,883.95
+ALD-VR14-7165,"Aldane Vireo 14 G4 Laptop, Core i7, 16GB, 512GB SSD",Aldane,Laptops,1559.99,1249.00
+ALD-FW7-7332,"Aldane Forge W7 Workstation, Xeon, 32GB, 1TB SSD",Aldane,Desktops,3899.99,2312.00
+ALD-FW7-9364,"Aldane Forge W7 Workstation, Xeon, 64GB, 2TB SSD",Aldane,Desktops,3559.99,2554.50
+ALD-MN3-5108,"Aldane Mini 3 Desktop, Core i5, 8GB, 256GB SSD",Aldane,Desktops,879.99,645.12
+ALD-TW5-7116,"Aldane Tower 5 Desktop, Core i7, 16GB, 512GB SSD",Aldane,Desktops,1049.99,892.00
+ALD-SLT11-256L,"Aldane Slate 11 Tablet, 8GB, 256GB, LTE",Aldane,Tablets,779.99,628.71
+ALD-TC2-4064,"Aldane TC2 Thin Client, 4GB, 64GB",Aldane,Thin Clients,559.99,384.68
+ALD-R2-2412,"Aldane R2 Rack Server, 2x 24-Core, 128GB, 4x 1.92TB SSD",Aldane,Servers,12909.99,10994.01
+BEX-ARM-DUAL,Bexley Dual Monitor Arm,Bexley,Monitors,91.99,76.16
+BEX-M24-FHD,Bexley 24in Full HD Monitor,Bexley,Monitors,229.99,156.58
+BEX-M24-USBC,Bexley 24in Full HD USB-C Monitor,Bexley,Monitors,329.99,255.06
+BEX-M27-FHD,Bexley 27in Full HD Monitor,Bexley,Monitors,259.99,200.73
+BEX-M27-QHD,Bexley 27in QHD USB-C Monitor,Bexley,Monitors,689.99,489.00
+BEX-M34-UW,Bexley 34in Ultrawide Curved Monitor,Bexley,Monitors,729.99,592.56
+BEX-AD-DPHD,Bexley DisplayPort to HDMI Adapter,Bexley,Docks & Adapters,,13.28
+BEX-UD40,Bexley UD-40 Universal USB-C Dock,Bexley,Docks & Adapters,289.99,245.56
+BEX-UD60,Bexley UD-60 Thunderbolt Dock,Bexley,Docks & Adapters,509.99,386.53
+DUN-BAG-15,Dunmore 15in Laptop Backpack,Dunmore,Peripherals,,42.50
+DUN-CAM-HD,Dunmore HD Webcam,Dunmore,Peripherals,86.99,67.49
+DUN-KB-W,Dunmore Wired Keyboard,Dunmore,Peripherals,24.99,21.48
+DUN-KM-WL,Dunmore Wireless Keyboard and Mouse Combo,Dunmore,Peripherals,63.99,56.15
+DUN-MS-W,Dunmore Wired Mouse,Dunmore,Peripherals,12.99,9.00
+DUN-PRV-14,Dunmore 14in Privacy Filter,Dunmore,Peripherals,74.99,53.06
+HAL-HS-USB,Halvern USB Headset,Halvern,Peripherals,61.99,47.80
+HAL-SPK-USB,Halvern USB Conference Speakerphone,Halvern,Peripherals,219.99,168.96
+DUN-C6-07,"Dunmore Cat6 Patch Cable, 7ft",Dunmore,Cables,,4.32
+DUN-DP-06,"Dunmore DisplayPort Cable, 6ft",Dunmore,Cables,,8.64
+DUN-HDMI-06,"Dunmore HDMI Cable, 6ft",Dunmore,Cables,,7.41
+DUN-HDMI-10,"Dunmore HDMI Cable, 10ft",Dunmore,Cables,,10.94
+DUN-HUB-4,Dunmore 4-Port USB Hub,Dunmore,Cables,,25.19
+DUN-PWR-06,"Dunmore Power Cord, 6ft",Dunmore,Cables,,6.57
+DUN-USBC-06,"Dunmore USB-C Cable, 6ft",Dunmore,Cables,10.99,8.94
+CRN-FW-S,"Corrin Firewall, Small Office",Corrin Networks,Networking,869.99,706.47
+CRN-SW24,Corrin 24-Port Gigabit Managed Switch,Corrin Networks,Networking,749.99,586.54
+CRN-SW48,Corrin 48-Port Gigabit Managed Switch,Corrin Networks,Networking,1199.99,839.00
+CRN-SW48P,Corrin 48-Port Gigabit PoE+ Switch,Corrin Networks,Networking,7529.99,5290.00
+TAM-EXT-2TE,Tamsin 2TB Encrypted External Drive,Tamsin Storage,Storage,,224.45
+TAM-SSD-1T,Tamsin 1TB Portable SSD,Tamsin Storage,Storage,119.99,83.32
+TAM-SSD-2T,Tamsin 2TB Portable SSD,Tamsin Storage,Storage,179.99,145.77
+KES-SRG-8,Kestrin 8-Outlet Surge Protector,Kestrin Power,Power,26.99,19.43
+KES-UPS-1000,Kestrin 1000VA Tower UPS,Kestrin Power,Power,299.99,233.88
+ELS-DGM-1Y,"Elsworth Diagram Tool, 1 Year, per User",Elsworth Software,Software,,97.15
+ELS-EPS-1Y,"Elsworth Endpoint Security, 1 Year, per Device",Elsworth Software,Software,55.99,35.81
+ELS-OFC-1Y,"Elsworth Office Suite, 1 Year, per User",Elsworth Software,Software,159.99,112.56
+ELS-PDF-P,"Elsworth PDF Editor, Perpetual License",Elsworth Software,Software,229.99,160.29
+ELS-PRJ-1Y,"Elsworth Project Planner, 1 Year, per User",Elsworth Software,Software,369.99,261.29
+ELS-RMT-1Y,"Elsworth Remote Access, 1 Year, per User",Elsworth Software,Software,,63.19
+ALD-WTY-3OS,"Aldane 3-Year Onsite Next-Business-Day Warranty, Laptop",Aldane,Services & Warranties,,135.37
+ALD-WTY-4OS,"Aldane 4-Year Onsite Next-Business-Day Warranty, Laptop",Aldane,Services & Warranties,,181.02
+ALD-WTY-KYD,"Aldane Keep Your Drive, 3 Years",Aldane,Services & Warranties,,36.03
+KES-WTY-3EX,"Kestrin UPS Extended Warranty, 3 Years",Kestrin Power,Services & Warranties,,97.98
+SVC-INST-HR,"Larkfield Onsite Installation, per Hour",Larkfield Federal Supply,Services & Warranties,,115.52

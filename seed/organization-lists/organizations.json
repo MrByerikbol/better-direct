@@ -1,0 +1,4 @@
+[
+  { "id": "usagov", "name": "usagov", "type": "buyer" },
+  { "id": "larkfield", "name": "Larkfield", "type": "seller" }
+]

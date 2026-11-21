@@ -1,0 +1,52 @@
+sku,description,manufacturer,category,list_price,ceiling_price
+ALD-SL14-5165,"Aldane Solent 14 Rugged Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,2219.99,1976.67
+ALD-SL14-7165,"Aldane Solent 14 Rugged Laptop, Core i7, 16GB, 512GB SSD",Aldane,Laptops,3149.99,2246.36
+ALD-SL14-7321,"Aldane Solent 14 Rugged Laptop, Core i7, 32GB, 1TB SSD",Aldane,Laptops,3589.99,2268.40
+ALD-FW7-7332,"Aldane Forge W7 Workstation, Xeon, 32GB, 1TB SSD",Aldane,Desktops,3899.99,2950.00
+ALD-MEM-32,Aldane 32GB DDR5 Server Memory Module,Aldane,Servers,219.99,170.09
+ALD-MEM-64,Aldane 64GB DDR5 Server Memory Module,Aldane,Servers,399.99,319.60
+ALD-PSU-800,Aldane 800W Hot-Plug Server Power Supply,Aldane,Servers,,193.27
+ALD-R2-1632,"Aldane R2 Rack Server, 1x 16-Core, 32GB, 2x 960GB SSD",Aldane,Servers,6179.99,4792.78
+ALD-R2-1664,"Aldane R2 Rack Server, 1x 16-Core, 64GB, 4x 960GB SSD",Aldane,Servers,9219.99,6347.86
+ALD-R2-2412,"Aldane R2 Rack Server, 2x 24-Core, 128GB, 4x 1.92TB SSD",Aldane,Servers,12909.99,10218.00
+ALD-R4-3225,"Aldane R4 Rack Server, 2x 32-Core, 256GB, 8x 1.92TB SSD",Aldane,Servers,23399.99,19309.59
+ALD-R4-3251,"Aldane R4 Rack Server, 2x 32-Core, 512GB, 8x 3.84TB SSD",Aldane,Servers,40229.99,28541.00
+ALD-SSD-192,Aldane 1.92TB Server SSD,Aldane,Servers,649.99,493.93
+BEX-M27-QHD,Bexley 27in QHD USB-C Monitor,Bexley,Monitors,689.99,372.80
+DUN-C6-07,"Dunmore Cat6 Patch Cable, 7ft",Dunmore,Cables,,4.89
+DUN-C6-14,"Dunmore Cat6 Patch Cable, 14ft",Dunmore,Cables,,7.35
+DUN-C6-25,"Dunmore Cat6 Patch Cable, 25ft",Dunmore,Cables,,9.88
+CRN-AP6-IN,Corrin Wi-Fi 6E Indoor Access Point,Corrin Networks,Networking,659.99,452.33
+CRN-AP6-OUT,Corrin Wi-Fi 6 Outdoor Access Point,Corrin Networks,Networking,1179.99,1042.00
+CRN-CLD-1Y,"Corrin Cloud Management License, 1 Year, per Device",Corrin Networks,Networking,,94.50
+CRN-CORE32,Corrin 32-Port 100G Core Switch,Corrin Networks,Networking,26519.99,21616.03
+CRN-FW-L,"Corrin Firewall, Enterprise",Corrin Networks,Networking,19429.99,15985.00
+CRN-FW-M,"Corrin Firewall, Mid-Size",Corrin Networks,Networking,4939.99,3869.00
+CRN-RMK,Corrin Switch Rack Mount Kit,Corrin Networks,Networking,,32.33
+CRN-SFP-LR,Corrin 10G SFP+ LR Transceiver,Corrin Networks,Networking,,115.79
+CRN-SFP-SR,Corrin 10G SFP+ SR Transceiver,Corrin Networks,Networking,83.99,61.40
+CRN-SW24,Corrin 24-Port Gigabit Managed Switch,Corrin Networks,Networking,749.99,573.23
+CRN-SW24P,Corrin 24-Port Gigabit PoE+ Switch,Corrin Networks,Networking,4669.99,3197.26
+CRN-SW48P,Corrin 48-Port Gigabit PoE+ Switch,Corrin Networks,Networking,7529.99,5184.00
+TAM-HDD-4T,Tamsin 4TB Enterprise Hard Drive,Tamsin Storage,Storage,199.99,142.88
+TAM-HDD-8T,Tamsin 8TB Enterprise Hard Drive,Tamsin Storage,Storage,279.99,209.90
+TAM-NAS4,"Tamsin 4-Bay Network Storage (NAS), Diskless",Tamsin Storage,Storage,1269.99,913.74
+TAM-NAS8,"Tamsin 8-Bay Network Storage (NAS), Diskless",Tamsin Storage,Storage,2439.99,1844.00
+TAM-SAN12,Tamsin 12-Bay Storage Expansion Shelf,Tamsin Storage,Storage,7039.99,5780.00
+KES-BAT-1500,"Kestrin Replacement Battery Pack, 1500VA",Kestrin Power,Power,,220.95
+KES-PDU-B,Kestrin Basic Rack PDU,Kestrin Power,Power,,130.61
+KES-PDU-M,Kestrin Metered Rack PDU,Kestrin Power,Power,509.99,412.00
+KES-UPS-1500R,Kestrin 1500VA Rack UPS,Kestrin Power,Power,1109.99,910.00
+KES-UPS-3000R,Kestrin 3000VA Rack UPS,Kestrin Power,Power,3349.99,2265.09
+ELS-BKS-1Y,"Elsworth Server Backup, 1 Year, per Server",Elsworth Software,Software,619.99,518.43
+ELS-BKW-1Y,"Elsworth Workstation Backup, 1 Year, per Device",Elsworth Software,Software,53.99,47.95
+ELS-EPS-1Y,"Elsworth Endpoint Security, 1 Year, per Device",Elsworth Software,Software,55.99,37.49
+ELS-PWV-1Y,"Elsworth Password Vault, 1 Year, per User",Elsworth Software,Software,61.99,41.29
+ELS-SRV-CAL,"Elsworth Server OS Client Access License, per User",Elsworth Software,Software,,48.85
+ELS-SRV-STD,"Elsworth Server OS, Standard Edition, 16 Cores",Elsworth Software,Software,1469.99,1202.00
+ELS-VRT-SKT,"Elsworth Virtualization Host License, per Socket",Elsworth Software,Software,979.99,839.26
+ALD-WTY-SRV5,"Aldane 5-Year Mission Critical Support, Server",Aldane,Services & Warranties,,1977.77
+CRN-SUB-TP1,"Corrin Firewall Threat Protection, 1 Year",Corrin Networks,Services & Warranties,,958.00
+CRN-SUP-SW1,"Corrin Switch Support, 1 Year",Corrin Networks,Services & Warranties,,146.78
+SVC-WIPE-DEV,"Larkfield Data Wipe and Recycling, per Device",Larkfield Federal Supply,Services & Warranties,,30.45
+TAM-SUP-5Y,"Tamsin NAS Support, 5 Years",Tamsin Storage,Services & Warranties,,470.52

@@ -1,0 +1,20 @@
+[
+  {
+    "code": "CORVANE",
+    "name": "CORVANE Technology Schedule",
+    "description": "Broad, long-running schedule covering most IT products and services.",
+    "program_manager": "u-morgan"
+  },
+  {
+    "code": "LINDEN-3",
+    "name": "LINDEN-3 Agency Enterprise Contract",
+    "description": "Agency-wide contract for networking, storage, servers, software and related services.",
+    "program_manager": "u-riley"
+  },
+  {
+    "code": "WILLET",
+    "name": "WILLET Workplace Devices BPA",
+    "description": "Blanket purchase agreement for laptops, desktops, monitors and accessories.",
+    "program_manager": "u-morgan"
+  }
+]

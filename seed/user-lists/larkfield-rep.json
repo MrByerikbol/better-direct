@@ -1,0 +1,10 @@
+{
+  "id": "u-larkfield-salesrep",
+  "name": "Larkfield sales rep",
+  "email": "sales-rep@larkfield.example",
+  "password": "password",
+  "active": true,
+  "organizationId": "larkfield",
+  "roles": ["sales-rep"],
+  "contractCodes": ["CORVANE", "LINDEN-3", "WILLET"]
+}

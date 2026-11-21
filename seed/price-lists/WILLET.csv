@@ -1,0 +1,41 @@
+sku,description,manufacturer,category,list_price,ceiling_price
+ALD-KS15-7321,"Aldane Kestra 15 Laptop, Core i7, 32GB, 1TB SSD",Aldane,Laptops,1909.99,1519.93
+ALD-SL14-7321,"Aldane Solent 14 Rugged Laptop, Core i7, 32GB, 1TB SSD",Aldane,Laptops,3589.99,3038.69
+ALD-VR13-5165,"Aldane Vireo 13 G4 Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,1109.99,878.00
+ALD-VR13-7165,"Aldane Vireo 13 G4 Laptop, Core i7, 16GB, 512GB SSD",Aldane,Laptops,1349.99,1037.51
+ALD-VR14-5165,"Aldane Vireo 14 G4 Laptop, Core i5, 16GB, 512GB SSD",Aldane,Laptops,1289.99,903.32
+ALD-VR14-7165,"Aldane Vireo 14 G4 Laptop, Core i7, 16GB, 512GB SSD",Aldane,Laptops,1559.99,1212.53
+ALD-VR14-7321,"Aldane Vireo 14 G4 Laptop, Core i7, 32GB, 1TB SSD",Aldane,Laptops,2079.99,1493.17
+ALD-MN3-7116,"Aldane Mini 3 Desktop, Core i7, 16GB, 512GB SSD",Aldane,Desktops,1169.99,906.77
+ALD-TW5-5108,"Aldane Tower 5 Desktop, Core i5, 8GB, 256GB SSD",Aldane,Desktops,689.99,568.00
+ALD-TW5-7116,"Aldane Tower 5 Desktop, Core i7, 16GB, 512GB SSD",Aldane,Desktops,1049.99,922.85
+ALD-SLT11-128,"Aldane Slate 11 Tablet, 8GB, 128GB, Wi-Fi",Aldane,Tablets,729.99,505.74
+ALD-SLT11-256L,"Aldane Slate 11 Tablet, 8GB, 256GB, LTE",Aldane,Tablets,779.99,657.00
+ALD-SLT11-KB,Aldane Slate 11 Keyboard Cover,Aldane,Tablets,,89.01
+ALD-SLT11-RC,Aldane Slate 11 Rugged Case,Aldane,Tablets,,43.12
+ALD-TC2-4064,"Aldane TC2 Thin Client, 4GB, 64GB",Aldane,Thin Clients,559.99,368.64
+ALD-TC4-8128,"Aldane TC4 Thin Client, 8GB, 128GB",Aldane,Thin Clients,709.99,514.86
+BEX-M22-FHD,Bexley 22in Full HD Monitor,Bexley,Monitors,189.99,123.78
+BEX-M24-FHD,Bexley 24in Full HD Monitor,Bexley,Monitors,229.99,164.11
+BEX-M24-USBC,Bexley 24in Full HD USB-C Monitor,Bexley,Monitors,329.99,247.35
+BEX-M27-CRV,Bexley 27in Curved Monitor,Bexley,Monitors,339.99,277.59
+BEX-M27-QHD,Bexley 27in QHD USB-C Monitor,Bexley,Monitors,689.99,476.35
+BEX-M32-4K,Bexley 32in 4K Monitor,Bexley,Monitors,799.99,598.00
+BEX-AD-CETH,Bexley USB-C to Ethernet Adapter,Bexley,Docks & Adapters,39.99,28.35
+BEX-TA2,Bexley TA-2 USB-C Travel Adapter,Bexley,Docks & Adapters,72.99,55.52
+BEX-UD40,Bexley UD-40 Universal USB-C Dock,Bexley,Docks & Adapters,289.99,239.72
+DUN-CAM-4K,Dunmore 4K Webcam,Dunmore,Peripherals,269.99,190.50
+DUN-KB-WL,Dunmore Wireless Keyboard,Dunmore,Peripherals,57.99,45.94
+DUN-KM-WL,Dunmore Wireless Keyboard and Mouse Combo,Dunmore,Peripherals,63.99,54.97
+DUN-MS-WL,Dunmore Wireless Mouse,Dunmore,Peripherals,29.99,25.79
+DUN-PRV-24,Dunmore 24in Privacy Filter,Dunmore,Peripherals,109.99,83.00
+DUN-SLV-14,Dunmore 14in Laptop Sleeve,Dunmore,Peripherals,,21.70
+HAL-HS-ANC,Halvern Wireless Noise-Cancelling Headset,Halvern,Peripherals,339.99,242.87
+DUN-LOCK-K,Dunmore Keyed Laptop Cable Lock,Dunmore,Cables,24.99,21.94
+DUN-USBC-03,"Dunmore USB-C Cable, 3ft",Dunmore,Cables,6.99,6.14
+ELS-EPS-1Y,"Elsworth Endpoint Security, 1 Year, per Device",Elsworth Software,Software,55.99,37.40
+ALD-WTY-3DP,"Aldane 3-Year Depot Warranty, Laptop",Aldane,Services & Warranties,,63.18
+ALD-WTY-ADP,Aldane 3-Year Accidental Damage Protection,Aldane,Services & Warranties,,97.33
+ALD-WTY-DT3,"Aldane 3-Year Onsite Warranty, Desktop",Aldane,Services & Warranties,,93.76
+BEX-WTY-3AX,"Bexley 3-Year Advance Exchange, Monitor",Bexley,Services & Warranties,,24.17
+SVC-IMG-DEV,"Larkfield Imaging and Asset Tagging, per Device",Larkfield Federal Supply,Services & Warranties,,34.75

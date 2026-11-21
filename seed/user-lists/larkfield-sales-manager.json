@@ -1,0 +1,9 @@
+{
+  "id": "u-larkfield-sales-manager",
+  "name": "Avery Chen",
+  "email": "sales-manager@larkfield.example",
+  "password": "password",
+  "active": true,
+  "organizationId": "larkfield",
+  "roles": ["sales-manager"]
+}

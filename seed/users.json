@@ -1,0 +1,56 @@
+[
+  {
+    "id": "u-jordan",
+    "name": "Jordan Ellis",
+    "email": "jordan.ellis@larkfield.example",
+    "title": "Sales Rep",
+    "role": "sales-rep",
+    "active": true,
+    "password": "password"
+  },
+  {
+    "id": "u-sam",
+    "name": "Sam Novak",
+    "email": "sam.novak@larkfield.example",
+    "title": "Sales Rep",
+    "role": "sales-rep",
+    "active": true,
+    "password": "password"
+  },
+  {
+    "id": "u-casey",
+    "name": "Casey Lindqvist",
+    "email": "casey.lindqvist@larkfield.example",
+    "title": "Sales Rep",
+    "role": "sales-rep",
+    "active": true,
+    "password": "password"
+  },
+  {
+    "id": "u-avery",
+    "name": "Avery Chen",
+    "email": "avery.chen@larkfield.example",
+    "title": "Sales Manager",
+    "role": "sales-manager",
+    "active": true,
+    "password": "password"
+  },
+  {
+    "id": "u-morgan",
+    "name": "Morgan Reyes",
+    "email": "morgan.reyes@larkfield.example",
+    "title": "Program Manager",
+    "role": "program-manager",
+    "active": true,
+    "password": "password"
+  },
+  {
+    "id": "u-riley",
+    "name": "Riley Okafor",
+    "email": "riley.okafor@larkfield.example",
+    "title": "Program Manager",
+    "role": "program-manager",
+    "active": true,
+    "password": "password"
+  }
+]

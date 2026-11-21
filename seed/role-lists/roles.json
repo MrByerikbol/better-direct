@@ -1,0 +1,7 @@
+[
+  { "id": "superadmin", "name": "superadmin" },
+  { "id": "government", "name": "government" },
+  { "id": "sales-rep", "name": "sales-rep" },
+  { "id": "sales-manager", "name": "sales-manager" },
+  { "id": "program-manager", "name": "program-manager" }
+]

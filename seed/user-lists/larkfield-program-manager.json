@@ -1,0 +1,10 @@
+{
+  "id": "u-morgan",
+  "name": "Morgan Reyes",
+  "email": "morgan.reyes@larkfield.example",
+  "password": "password",
+  "active": true,
+  "organizationId": "larkfield",
+  "roles": ["program-manager"],
+  "contractCodes": ["CORVANE", "WILLET","LINDEN-3"]
+}

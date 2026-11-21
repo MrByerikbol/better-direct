@@ -1,0 +1,134 @@
+[
+  {
+    "id": "u-buyer-agency-for-lake-and-canal-navigation",
+    "name": "buyer",
+    "email": "buyer1@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Agency for Lake and Canal Navigation",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-bureau-of-dune-and-estuary-records",
+    "name": "buyer",
+    "email": "buyer2@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Bureau of Dune and Estuary Records",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-bureau-of-highland-surveys",
+    "name": "buyer",
+    "email": "buyer3@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Bureau of Highland Surveys",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-bureau-of-tidal-energy",
+    "name": "buyer",
+    "email": "buyer4@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Bureau of Tidal Energy",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-federal-mapping-directorate",
+    "name": "buyer",
+    "email": "buyer5@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Federal Mapping Directorate",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-office-of-community-fund-stewardship",
+    "name": "buyer",
+    "email": "buyer6@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Office of Community Fund Stewardship",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-office-of-prairie-connectivity",
+    "name": "buyer",
+    "email": "buyer7@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Office of Prairie Connectivity",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-office-of-trail-and-park-systems",
+    "name": "buyer",
+    "email": "buyer8@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Office of Trail and Park Systems",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-office-of-weather-data-services",
+    "name": "buyer",
+    "email": "buyer9@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Office of Weather Data Services",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-relief-depot-coordination-office",
+    "name": "buyer",
+    "email": "buyer10@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Relief Depot Coordination Office",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-usagov",
+    "name": "buyer",
+    "email": "buyer11@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "usagov",
+    "roles": [
+      "government"
+    ]
+  },
+  {
+    "id": "u-buyer-wellness-survey-analytics-bureau",
+    "name": "buyer",
+    "email": "buyer12@larkfield.example",
+    "password": "password",
+    "active": true,
+    "organizationName": "Wellness Survey Analytics Bureau",
+    "roles": [
+      "government"
+    ]
+  }
+]
